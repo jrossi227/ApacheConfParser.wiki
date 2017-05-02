@@ -19,7 +19,7 @@ for(int i=0; i<directives.length; i++) {
 }
 ```
 
-####Search for all VirtualHost Enclosures
+#### Search for all VirtualHost Enclosures
 
 ```java
 /* Code to Search for "VirtualHost" enclosures and print results */
