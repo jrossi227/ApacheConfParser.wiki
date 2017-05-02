@@ -1,4 +1,4 @@
-####Search for all "Listen" directives
+#### Search for all "Listen" directives
 
 ```java
 /* Code to search for the Directive "Listen" and print the results */
@@ -40,7 +40,7 @@ for(int i=0; i<enclosures.length; i++) {
 }
 ```
 
-####Search for all ServerName directives inside of VirtualHost enclosures
+#### Search for all ServerName directives inside of VirtualHost enclosures
 
 ```java
 /* Code to search for ServerName directives inside VirtualHost enclosures and print results */
@@ -68,7 +68,7 @@ for(int i=0; i<enclosures.length; i++) {
 
 ```
 
-####Grab the active file list
+#### Grab the active file list
 
 ```java
 /* Grab the active configuration file list */
@@ -88,7 +88,7 @@ for(int i=0; i<files.length; i++) {
 }
 ```
 
-####Print the configuration tree
+#### Print the configuration tree
 
 ```java
 
